@@ -183,35 +183,38 @@ An ongoing collection of experiments across frontend development, software engin
 
 <div align="center">
 
-<h2>04 // DEVELOPMENT LOG</h2>
+\<a id="development-log">\</a>
 
-<code>OPERATOR ACTIVITY : PUBLIC RECORD</code>
+\<div align="center">
 
-<p>A snapshot of development activity and GitHub contributions.</p>
+\<h2>04 // DEVELOPMENT LOG\</h2>
 
-<br/>
+\<code>OPERATOR ACTIVITY : PUBLIC RECORD\</code>
 
-<img src="https://github-readme-stats.vercel.app/api?username=rajputrudra494-svg&show_icons=true&hide_border=true&bg_color=080F19&title_color=75D8D0&text_color=EAF8F5&icon_color=318E88" width="100%" alt="GitHub statistics"/>
+\<p>Development activity, repositories and contribution history.\</p>
 
-<br/><br/>
+\<br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajputrudra494-svg&layout=compact&hide_border=true&bg_color=080F19&title_color=75D8D0&text_color=EAF8F5" width="100%" alt="Most used programming languages"/>
+\<a href="[https://github.com/rajputrudra494-svg?tab=repositories](https://github.com/rajputrudra494-svg?tab=repositories)"> \<img src="[https://img.shields.io/badge/TOTAL_REPOSITORIES-76-102624?style=for-the-badge&logo=github&logoColor=75D8D0](https://img.shields.io/badge/TOTAL_REPOSITORIES-76-102624?style=for-the-badge\&logo=github\&logoColor=75D8D0)" alt="Repositories"/> \</a>
 
-<br/><br/>
+\<a href="[https://github.com/rajputrudra494-svg?tab=stars](https://github.com/rajputrudra494-svg?tab=stars)"> \<img src="[https://img.shields.io/badge/STARS-2-102624?style=for-the-badge&logo=github&logoColor=75D8D0](https://img.shields.io/badge/STARS-2-102624?style=for-the-badge\&logo=github\&logoColor=75D8D0)" alt="Stars"/> \</a>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rajputrudra494-svg&hide_border=true&background=080F19&ring=75D8D0&fire=318E88&currStreakLabel=75D8D0&sideLabels=EAF8F5&dates=8BA5A2" width="100%" alt="GitHub contribution streak"/>
+\<a href="[https://github.com/rajputrudra494-svg](https://github.com/rajputrudra494-svg)"> \<img src="[https://img.shields.io/badge/PROFILE-ACTIVE-102624?style=for-the-badge&logo=github&logoColor=75D8D0](https://img.shields.io/badge/PROFILE-ACTIVE-102624?style=for-the-badge\&logo=github\&logoColor=75D8D0)" alt="Profile status"/> \</a>
 
-</div>
+\<br/>\<br/>
 
-<img src="assets/signal-animation.svg" width="100%" alt="Mission Control signal telemetry"/>
+\<h3>CONTRIBUTION ACTIVITY\</h3>
 
-<div align="center">
+\<img src="[https://ghchart.rshah.org/75D8D0/rajputrudra494-svg](https://ghchart.rshah.org/75D8D0/rajputrudra494-svg)" width="100%" alt="GitHub contribution calendar"/>
 
-<h2>05 // DEVELOPMENT DIRECTIVE</h2>
+\<br/>\<br/>
 
-<code>MC-001 : OPERATING PRINCIPLES</code>
+\<code>ACTIVITY TRACKING : ENABLED\</code>
 
-</div>
+\</div>
+
+\<img src="assets/signal-animation.svg" width="100%" alt="Mission Control signal telemetry"/>&#x20;
+
 
 ```text
 01  EXPLORE
