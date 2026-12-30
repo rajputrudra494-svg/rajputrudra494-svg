@@ -1,20 +1,31 @@
-\<!-- MISSION CONTROL // RUDRA -->
+<!-- ================================================== -->
+<!-- MISSION CONTROL // RUDRA -->
+<!-- OPERATOR ID: MC-001 -->
+<!-- ================================================== -->
 
-\<div align="center">
+<div align="center">
 
-&#x20; \<img src="assets/mission-banner.svg" width="100%" alt="MISSION CONTROL // RUDRA"/>
+<img src="assets/mission-banner.svg" width="100%" alt="MISSION CONTROL - Rudra"/>
 
-&#x20; \<br/>
+<br/>
 
-&#x20; \<h3>INDEPENDENT DEVELOPER & EXPERIMENTAL BUILDER\</h3>
+<h3>INDEPENDENT DEVELOPER & EXPERIMENTAL BUILDER</h3>
 
-&#x20; \<p>     \<code>OPERATOR MC-001\</code>     \&nbsp;·\&nbsp;     \<code>EARTH / INDIA\</code>     \&nbsp;·\&nbsp;     \<code>BUILDING THE UNEXPECTED\</code>   \</p>
+<p>
+<code>OPERATOR MC-001</code>
+&nbsp;·&nbsp;
+<code>EARTH / INDIA</code>
+&nbsp;·&nbsp;
+<code>BUILDING THE UNEXPECTED</code>
+</p>
 
-&#x20; \<p>\<i>Exploring ideas. Engineering experiences. Building beyond conventional boundaries.\</i>\</p>
+<p><i>Exploring ideas. Engineering experiences. Building beyond conventional boundaries.</i></p>
 
-\</div>
+</div>
 
----
+<div align="center">
+<img src="assets/system-divider.svg" width="100%" alt="System Divider"/>
+</div>
 
 ## `01` // OPERATOR IDENTIFICATION
 
@@ -32,117 +43,161 @@ I don't believe development should be limited to a single environment. There's a
 ┌──────────────────────────────────────────────────────┐
 │                  OPERATOR PROFILE                    │
 ├──────────────────────────────────────────────────────┤
+│                                                      │
 │  OPERATOR       : RUDRA                               │
 │  DESIGNATION    : DEVELOPER / BUILDER                 │
-│  SPECIALIZATION : SOFTWARE & CREATIVE TECHNOLOGY      │
+│  CLASSIFICATION : SOFTWARE & CREATIVE TECHNOLOGY      │
 │  LOCATION       : EARTH / INDIA                       │
-│  STATUS         : EXPLORING / ENGINEERING / BUILDING  │
+│  CURRENT MODE   : EXPLORING / ENGINEERING / BUILDING  │
+│                                                      │
 └──────────────────────────────────────────────────────┘
 ```
 
+<div align="center">
+<img src="assets/system-divider.svg" width="100%" alt="System Divider"/>
+</div>
+
 ## `02` // OPERATIONAL DOMAINS
 
-| SECTOR          | OPERATION             | FOCUS                              |
-| :-------------- | :-------------------- | :--------------------------------- |
-| `01 / WEB`      | Interface Engineering | Frontend & interactive experiences |
-| `02 / GAME`     | Game Engineering      | Godot & multiplayer systems        |
-| `03 / 3D`       | Visual Engineering    | Blender & 3D environments          |
-| `04 / SOFTWARE` | System Development    | Programming & automation           |
-| `05 / R&D`      | Experimental Division | Creative technology & prototypes   |
+| SECTOR | OPERATION | FOCUS |
+|:---|:---|:---|
+| `01 / WEB` | Interface Engineering | Frontend & interactive experiences |
+| `02 / GAME` | Game Engineering | Godot & multiplayer systems |
+| `03 / 3D` | Visual Engineering | Blender & 3D environments |
+| `04 / SOFTWARE` | System Development | Programming & automation |
+| `05 / R&D` | Experimental Division | Creative technology & prototypes |
 
----
+<div align="center">
+<img src="assets/system-divider.svg" width="100%" alt="System Divider"/>
+</div>
 
 ## `03` // ACTIVE MISSIONS
 
 **SELECTED PROJECTS FROM THE DEVELOPMENT ARCHIVE**
 
-\<div align="center">   \<img src="assets/mission-flight.svg" width="100%" alt="Flight Simulator Mission FS-001"/> \</div>
+### ◈ MISSION FS-001 // FLIGHT SIMULATOR
 
-### ◈ FLIGHT SIMULATOR
+<img src="assets/mission-flight.svg" width="100%" alt="Flight Simulator Mission FS-001"/>
 
-`FS-001` · `SIMULATION / SOFTWARE ENGINEERING`
+**CLASSIFICATION:** SIMULATION / SOFTWARE ENGINEERING
 
 An independent flight simulation project exploring interactive systems and simulation development.
 
-**MISSION ACCESS:** [Open Repository →](https://github.com/rajputrudra494-svg/Flight-Simulator)
+**MISSION ACCESS:** [OPEN REPOSITORY →](https://github.com/rajputrudra494-svg/Flight-Simulator)
 
 ---
 
-### ◈ THE HOLLOW SIGNAL
+### ◈ MISSION THS-002 // THE HOLLOW SIGNAL
 
-`THS-002` · `GAME DEVELOPMENT / MULTIPLAYER`
+<img src="assets/mission-hollow.svg" width="100%" alt="The Hollow Signal Mission THS-002"/>
+
+**CLASSIFICATION:** GAME DEVELOPMENT / MULTIPLAYER
 
 A multiplayer horror experience built around atmosphere, cooperative gameplay, unexpected encounters and variable storytelling.
 
-**TECHNOLOGY:** Godot 4 · ENet · Multiplayer Networking
+**CORE SYSTEMS:** Godot 4 · ENet · Multiplayer Networking
 
 ---
 
-### ◈ EXPERIMENTAL ARCHIVE
+### ◈ MISSION EXP-003 // EXPERIMENTAL ARCHIVE
 
-`EXP-003` · `RESEARCH & DEVELOPMENT`
+**CLASSIFICATION:** RESEARCH & DEVELOPMENT
 
-A collection of experiments, prototypes and concepts across different areas of software and creative technology.
+A continuously evolving collection of experiments, prototypes and concepts across different areas of software and creative technology.
 
 ---
+
+<div align="center">
+<img src="assets/system-divider.svg" width="100%" alt="System Divider"/>
+</div>
 
 ## `04` // TECHNOLOGY ARRAY
 
 **PROGRAMMING LANGUAGES**
 
-`HTML`   `CSS`   `JavaScript`   `Python`   `C`
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `Python` &nbsp; `C`
 
-**DEVELOPMENT TOOLS**
+**DEVELOPMENT ENVIRONMENT**
 
-`Git`   `GitHub`   `VS Code`   `Windows`   `Linux`
+`Git` &nbsp; `GitHub` &nbsp; `VS Code` &nbsp; `Windows` &nbsp; `Linux`
 
 **CREATIVE ENGINEERING**
 
-`Godot`   `Blender`   `Supabase`
+`Godot` &nbsp; `Blender` &nbsp; `Supabase`
+
+**AREAS OF EXPLORATION**
+
+`Frontend Development` &nbsp; `Game Development` &nbsp; `3D Modelling` &nbsp; `Multiplayer Systems` &nbsp; `Creative Technology`
 
 ---
 
 ## `05` // DEVELOPMENT DIRECTIVE
 
 ```text
-[ DIRECTIVE 001 ]  EXPLORE
-                   Never stop questioning conventional ideas.
-
-[ DIRECTIVE 002 ]  EXPERIMENT
-                   Learn through building and testing.
-
-[ DIRECTIVE 003 ]  ENGINEER
-                   Turn concepts into functional systems.
-
-[ DIRECTIVE 004 ]  REFINE
-                   Improve every iteration.
-
-[ DIRECTIVE 005 ]  SHIP
-                   Create things people can actually experience.
+┌──────────────────────────────────────────────────────┐
+│                  CORE DIRECTIVES                     │
+├──────────────────────────────────────────────────────┤
+│                                                      │
+│  001 / EXPLORE                                       │
+│      Never stop questioning conventional ideas.     │
+│                                                      │
+│  002 / EXPERIMENT                                    │
+│      Learn through building and testing.             │
+│                                                      │
+│  003 / ENGINEER                                      │
+│      Turn concepts into functional systems.          │
+│                                                      │
+│  004 / REFINE                                        │
+│      Improve every iteration.                        │
+│                                                      │
+│  005 / SHIP                                          │
+│      Build things people can actually experience.    │
+│                                                      │
+└──────────────────────────────────────────────────────┘
 ```
+
+<div align="center">
+<img src="assets/system-divider.svg" width="100%" alt="System Divider"/>
+</div>
+
+## `06` // SIGNAL TELEMETRY
+
+**DEVELOPMENT SIGNAL / SYSTEM MONITOR**
+
+<div align="center">
+
+<img src="assets/signal-animation.svg" width="100%" alt="Mission Control Signal Telemetry"/>
+
+</div>
 
 ---
 
-## `06` // TRANSMISSION CHANNELS
+## `07` // TRANSMISSION CHANNELS
 
-\<div align="center">
+<div align="center">
 
-&#x20; \<a href="[https://github.com/rajputrudra494-svg](https://github.com/rajputrudra494-svg)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-ACCESS%20PROFILE-75D8D0?style=for-the-badge&logo=github&logoColor=white&labelColor=101820](https://img.shields.io/badge/GITHUB-ACCESS%20PROFILE-75D8D0?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=101820)" alt="GitHub Profile"/>
-&#x20; \</a>
+<a href="https://github.com/rajputrudra494-svg">
+<img src="https://img.shields.io/badge/GITHUB-ACCESS%20PROFILE-75D8D0?style=for-the-badge&logo=github&logoColor=white&labelColor=101820" alt="GitHub Profile"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<sub>MISSION CONTROL // RUDRA\</sub>
+<sub>MISSION CONTROL // RUDRA</sub>
 
-&#x20; \<br/>
+<br/>
 
-\<sub>INDEPENDENTLY BUILDING. CONSTANTLY EXPLORING.\</sub>
+<sub>INDEPENDENTLY BUILDING. CONSTANTLY EXPLORING.</sub>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<code>END OF TRANSMISSION // MC-001\</code>
+<code>OPERATOR MC-001</code>
 
-\</div>
+<br/>
 
-\<!-- END OF MISSION CONTROL -->
+<sub>END OF TRANSMISSION.</sub>
+
+</div>
+
+<!-- ================================================== -->
+<!-- END OF MISSION CONTROL -->
+<!-- ================================================== -->
