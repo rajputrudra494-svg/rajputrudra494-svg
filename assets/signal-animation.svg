@@ -1,0 +1,55 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#080F19"/>
+    <stop offset="1" stop-color="#102624"/>
+  </linearGradient>
+  <linearGradient id="wave" x1="0" x2="1">
+    <stop stop-color="#318E88" stop-opacity=".2"/>
+    <stop offset=".5" stop-color="#75D8D0"/>
+    <stop offset="1" stop-color="#318E88" stop-opacity=".2"/>
+  </linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#75D8D0" stroke-opacity=".08"/>
+  </pattern>
+</defs>
+
+<rect width="1200" height="220" rx="12" fill="url(#bg)"/>
+<rect width="1200" height="220" rx="12" fill="url(#grid)"/>
+<rect x="1" y="1" width="1198" height="218" rx="11" stroke="#75D8D0" stroke-opacity=".25"/>
+
+<g font-family="monospace">
+  <text x="35" y="38" fill="#75D8D0" font-size="13" letter-spacing="3">MISSION CONTROL // TELEMETRY</text>
+  <text x="1165" y="38" fill="#75D8D0" font-size="11" text-anchor="end">MC-005 / SIGNAL ACTIVE</text>
+  <text x="35" y="194" fill="#8199A7" font-size="10" letter-spacing="2">TRANSMISSION MONITOR</text>
+  <text x="1165" y="194" fill="#8199A7" font-size="10" text-anchor="end">SYSTEM STATUS : NOMINAL</text>
+</g>
+
+<path d="M35 112H1165" stroke="#75D8D0" stroke-opacity=".12" stroke-dasharray="3 8"/>
+
+<path d="M35 112
+L110 112 L125 104 L139 119 L154 78 L169 145
+L184 112 L255 112 L270 103 L284 120 L299 88
+L314 137 L329 112 L405 112 L420 100 L435 122
+L450 67 L465 155 L480 112 L555 112 L570 103
+L585 120 L600 81 L615 143 L630 112 L705 112
+L720 104 L735 118 L750 90 L765 136 L780 112
+L855 112 L870 101 L885 122 L900 74 L915 150
+L930 112 L1005 112 L1020 104 L1035 120
+L1050 87 L1065 138 L1080 112 L1165 112"
+stroke="url(#wave)" stroke-width="2.5" fill="none"
+stroke-linecap="round" stroke-linejoin="round">
+
+<animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/>
+</path>
+
+<circle cx="600" cy="81" r="5" fill="#75D8D0">
+  <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/>
+</circle>
+
+<circle cx="600" cy="81" r="13" stroke="#75D8D0" stroke-opacity=".5" fill="none">
+  <animate attributeName="r" values="9;17;9" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".8;0;.8" dur="2s" repeatCount="indefinite"/>
+</circle>
+</svg>
