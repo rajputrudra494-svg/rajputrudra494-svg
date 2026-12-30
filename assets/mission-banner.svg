@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080F19"/>
+      <stop offset=".58" stop-color="#0B1824"/>
+      <stop offset="1" stop-color="#102624"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="690" y1="40" x2="1150" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75D8D0" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#75D8D0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="radarGlow" cx="0" cy="0" r="1" gradientTransform="matrix(0 180 -180 0 965 170)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75D8D0" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#75D8D0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#75D8D0" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle cx="965" cy="170" r="180" fill="url(#radarGlow)"/>
+    <path d="M680 0L1200 0V340H980L680 0Z" fill="url(#beam)"/>
+
+    <!-- Radar instrumentation -->
+    <g transform="translate(965 170)" stroke="#75D8D0" stroke-opacity=".22">
+      <circle r="132"/><circle r="98"/><circle r="64"/><circle r="30"/>
+      <path d="M-150 0H150M0-150V150M-106-106L106 106M106-106L-106 106" stroke-opacity=".12"/>
+      <path d="M0-132A132 132 0 0 1 132 0" stroke="#75D8D0" stroke-opacity=".72" stroke-width="2"/>
+      <path d="M0 0L93-93" stroke="#75D8D0" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="93" cy="-93" r="3" fill="#75D8D0" stroke="none"/>
+      <circle cx="-63" cy="45" r="2.5" fill="#75D8D0" stroke="none"/>
+      <circle cx="42" cy="62" r="2" fill="#75D8D0" stroke="none"/>
+      <circle cx="-15" cy="-91" r="2" fill="#75D8D0" stroke="none"/>
+    </g>
+
+    <!-- Corner instrumentation -->
+    <path d="M36 54V36H54M1146 36H1164V54M36 286V304H54M1146 304H1164V286" stroke="#75D8D0" stroke-opacity=".65" stroke-width="1.5"/>
+    <path d="M36 78H260M36 84H180" stroke="#75D8D0" stroke-opacity=".18"/>
+    <path d="M940 304H1164" stroke="#75D8D0" stroke-opacity=".22"/>
+
+    <!-- Identity -->
+    <text x="64" y="76" fill="#75D8D0" font-family="monospace" font-size="12" letter-spacing="3">RUDRA // MISSION CONTROL</text>
+    <circle cx="67" cy="112" r="4" fill="#75D8D0"/>
+    <text x="81" y="116" fill="#9BB7B7" font-family="monospace" font-size="10" letter-spacing="2">OPERATOR STATUS: ONLINE</text>
+
+    <text x="60" y="190" fill="#EAF8F5" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">MISSION</text>
+    <text x="60" y="254" fill="#EAF8F5" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">CONTROL<tspan fill="#75D8D0">.</tspan></text>
+
+    <text x="65" y="286" fill="#91A8B8" font-family="monospace" font-size="11" letter-spacing="2">INDEPENDENT DEVELOPER  /  EXPERIMENTAL BUILDER</text>
+
+    <!-- Right-side data labels -->
+    <g font-family="monospace">
+      <text x="1080" y="57" fill="#75D8D0" font-size="9" text-anchor="end" letter-spacing="2">SECTOR 07</text>
+      <text x="1080" y="72" fill="#6F8995" font-size="8" text-anchor="end" letter-spacing="1.5">EARTH / INDIA</text>
+      <text x="1080" y="270" fill="#75D8D0" font-size="9" text-anchor="end" letter-spacing="2">MC-001</text>
+      <text x="1080" y="284" fill="#6F8995" font-size="8" text-anchor="end" letter-spacing="1">BUILD / EXPLORE / REFINE</text>
+    </g>
+    <path d="M64 314H320" stroke="#75D8D0" stroke-opacity=".35"/>
+    <path d="M330 314H342" stroke="#75D8D0" stroke-opacity=".8"/>
+    <text x="1150" y="324" fill="#57727D" font-family="monospace" font-size="8" text-anchor="end" letter-spacing="1.5">TRANSMISSION ESTABLISHED</text>
+  </g>
+</svg>
