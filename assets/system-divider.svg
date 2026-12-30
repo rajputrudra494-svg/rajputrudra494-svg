@@ -1,0 +1,38 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100">
+<defs>
+  <linearGradient id="line" x1="0" x2="1200">
+    <stop stop-color="#75D8D0" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#75D8D0"/>
+    <stop offset="1" stop-color="#75D8D0" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop stop-color="#75D8D0" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#75D8D0" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<g opacity=".8">
+  <path d="M30 50H1170" stroke="url(#line)" stroke-width="1"/>
+  <path d="M80 42V58M100 46V54M120 46V54M140 42V58"
+        stroke="#75D8D0" stroke-opacity=".45"/>
+  <path d="M1060 42V58M1080 46V54M1100 46V54M1120 42V58"
+        stroke="#75D8D0" stroke-opacity=".45"/>
+</g>
+
+<circle cx="600" cy="50" r="32" fill="url(#glow)"/>
+<circle cx="600" cy="50" r="14" stroke="#75D8D0" stroke-width="1" fill="#080F19"/>
+<circle cx="600" cy="50" r="5" fill="#75D8D0"/>
+<path d="M600 23V37M600 63V77M573 50H587M613 50H627"
+      stroke="#75D8D0" stroke-width="1"/>
+
+<path d="M560 50L548 38H530M640 50L652 62H670"
+      stroke="#75D8D0" stroke-opacity=".55" fill="none"/>
+
+<g fill="#75D8D0" font-family="monospace" font-size="9" letter-spacing="2">
+  <text x="35" y="31">MC / DIVISION 004</text>
+  <text x="1165" y="31" text-anchor="end">SYSTEM CONNECTED</text>
+  <text x="35" y="76">SECTOR 001</text>
+  <text x="1165" y="76" text-anchor="end">SECTOR 002</text>
+</g>
+</svg>
