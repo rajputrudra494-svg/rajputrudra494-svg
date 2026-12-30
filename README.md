@@ -1,5 +1,4 @@
-```markdown
-<div align="center">
+ <div align="center">
 
 <img src="assets/mission-banner.svg" width="100%" alt="MISSION CONTROL // RUDRA"/>
 
@@ -8,25 +7,19 @@
 <h2>INDEPENDENT DEVELOPER & EXPERIMENTAL BUILDER</h2>
 
 <p>
-  <code>OPERATOR MC-001</code>
-  &nbsp; · &nbsp;
-  <code>EARTH / INDIA</code>
-  &nbsp; · &nbsp;
-  <code>BUILDING THE UNEXPECTED</code>
+<code>OPERATOR MC-001</code> &nbsp; · &nbsp;
+<code>EARTH / INDIA</code> &nbsp; · &nbsp;
+<code>BUILDING THE UNEXPECTED</code>
 </p>
 
 <p><i>Exploring ideas. Engineering experiences. Building beyond conventional boundaries.</i></p>
 
 <br/>
 
-<a href="#operator-profile">OPERATOR PROFILE</a>
-&nbsp; / &nbsp;
-<a href="#mission-archive">MISSION ARCHIVE</a>
-&nbsp; / &nbsp;
-<a href="#technology-array">TECHNOLOGY ARRAY</a>
-&nbsp; / &nbsp;
-<a href="#development-log">DEVELOPMENT LOG</a>
-&nbsp; / &nbsp;
+<a href="#operator-profile">OPERATOR PROFILE</a> &nbsp; / &nbsp;
+<a href="#mission-archive">MISSION ARCHIVE</a> &nbsp; / &nbsp;
+<a href="#technology-array">TECHNOLOGY ARRAY</a> &nbsp; / &nbsp;
+<a href="#development-log">DEVELOPMENT LOG</a> &nbsp; / &nbsp;
 <a href="#transmission">TRANSMISSION</a>
 
 <br/><br/>
@@ -41,9 +34,7 @@
 
 <h2>01 // OPERATOR IDENTIFICATION</h2>
 
-<code>PERSONNEL FILE : MC-001</code>
-&nbsp; · &nbsp;
-<code>ACCESS LEVEL : PUBLIC</code>
+<code>PERSONNEL FILE : MC-001</code> · <code>ACCESS LEVEL : PUBLIC</code>
 
 </div>
 
@@ -141,8 +132,6 @@ Developed using Godot, with an experimental multiplayer architecture designed ar
 An ongoing collection of experiments across frontend development, software engineering, creative technology, automation and interactive systems.
 
 <code>STATUS : CONTINUOUS EXPLORATION</code>
-
-<br/>
 
 <div align="center">
 
@@ -282,4 +271,3 @@ Interested in technology, development or building something interesting?
 <sub>END OF TRANSMISSION · MC-001 · INDIA</sub>
 
 </div>
-```
