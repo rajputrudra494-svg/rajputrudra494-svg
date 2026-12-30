@@ -42,35 +42,59 @@
 </div>
 
 
-## `01` // OPERATOR IDENTIFICATION
-
-**IDENTITY: RUDRA SINGH**
-
-I'm Rudra, a developer interested in exploring different dimensions of technology.
-
-My interests span interactive web experiences, software development, game engineering and 3D environments.
-
-I enjoy experimenting with unconventional ideas, understanding how systems work and turning concepts into actual projects.
-
-I don't believe development should be limited to a single environment. There's always something new to explore, break down and build.
-
-```text
-┌──────────────────────────────────────────────────────┐
-│                  OPERATOR PROFILE                    │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  OPERATOR       : RUDRA                              │
-│  DESIGNATION    : DEVELOPER / BUILDER                │
-│  CLASSIFICATION : SOFTWARE & CREATIVE TECHNOLOGY     │
-│  LOCATION       : EARTH / INDIA                      │
-│  CURRENT MODE   : EXPLORING / ENGINEERING / BUILDING │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-```
 
 <div align="center">
-<img src="assets/system-divider.svg" width="100%" alt="System Divider"/>
+
+  <h2 id="operator-profile">01 // OPERATOR IDENTIFICATION</h2>
+  <p><code>PERSONNEL FILE : MC-001</code> &nbsp; <code>ACCESS LEVEL : PUBLIC</code></p>
+
 </div>
+
+<table>
+  <tr>
+    <td width="65%" valign="top">
+
+      <h3>RUDRA SINGH</h3>
+
+      Student developer. Independent builder. Technology enthusiast.
+
+      I'm interested in turning ideas into functional digital experiences — from interactive web interfaces and software experiments to game development and 3D environments.
+
+      I enjoy exploring unfamiliar technologies, experimenting with different approaches and understanding how things work beneath the surface.
+
+      <br/>
+
+      **CURRENT DIRECTIVE**
+
+      - Developing interactive digital experiences.
+      - Exploring game engineering and multiplayer systems.
+      - Improving software development and problem-solving skills.
+      - Experimenting with creative technology and 3D environments.
+
+    </td>
+    <td width="35%" valign="top">
+
+      <h3>OPERATOR DATA</h3>
+
+      | FIELD | INFORMATION |
+      |:--|:--|
+      | Designation | MC-001 |
+      | Classification | Developer |
+      | Base | India |
+      | Division | Independent |
+      | Primary focus | Engineering |
+      | Status | Active |
+
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+  <p><code>DIRECTIVE : EXPLORE // EXPERIMENT // ENGINEER // REFINE</code></p>
+
+</div>
+
 
 ## `02` // OPERATIONAL DOMAINS
 
