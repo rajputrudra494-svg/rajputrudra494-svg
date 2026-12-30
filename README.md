@@ -3,29 +3,44 @@
 <!-- OPERATOR ID: MC-001 -->
 <!-- ================================================== -->
 
+
 <div align="center">
 
-<img src="assets/mission-banner.svg" width="100%" alt="MISSION CONTROL - Rudra"/>
+  <img src="assets/mission-banner.svg" width="100%" alt="Mission Control — Rudra"/>
 
-<br/>
+  <br/>
 
-<h3>INDEPENDENT DEVELOPER & EXPERIMENTAL BUILDER</h3>
+  <h2>INDEPENDENT DEVELOPER & EXPERIMENTAL BUILDER</h2>
 
-<p>
-<code>OPERATOR MC-001</code>
-&nbsp;·&nbsp;
-<code>EARTH / INDIA</code>
-&nbsp;·&nbsp;
-<code>BUILDING THE UNEXPECTED</code>
-</p>
+  <p>
+    <code>OPERATOR MC-001</code>
+    &nbsp;·&nbsp;
+    <code>EARTH / INDIA</code>
+    &nbsp;·&nbsp;
+    <code>BUILDING THE UNEXPECTED</code>
+  </p>
 
-<p><i>Exploring ideas. Engineering experiences. Building beyond conventional boundaries.</i></p>
+  <p>
+    Exploring ideas. Engineering experiences.
+    Building things beyond conventional boundaries.
+  </p>
+
+  <br/>
+
+  <a href="#operator-profile">OPERATOR PROFILE</a>
+  &nbsp; / &nbsp;
+  <a href="#mission-archive">MISSION ARCHIVE</a>
+  &nbsp; / &nbsp;
+  <a href="#technology-array">TECHNOLOGY ARRAY</a>
+  &nbsp; / &nbsp;
+  <a href="#transmission">TRANSMISSION</a>
+
+  <br/><br/>
+
+  <img src="assets/system-divider.svg" width="100%" alt="System divider"/>
 
 </div>
 
-<div align="center">
-<img src="assets/system-divider.svg" width="100%" alt="System Divider"/>
-</div>
 
 ## `01` // OPERATOR IDENTIFICATION
 
