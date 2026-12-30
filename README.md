@@ -44,11 +44,11 @@ I don't believe development should be limited to a single environment. There's a
 │                  OPERATOR PROFILE                    │
 ├──────────────────────────────────────────────────────┤
 │                                                      │
-│  OPERATOR       : RUDRA                               │
-│  DESIGNATION    : DEVELOPER / BUILDER                 │
-│  CLASSIFICATION : SOFTWARE & CREATIVE TECHNOLOGY      │
-│  LOCATION       : EARTH / INDIA                       │
-│  CURRENT MODE   : EXPLORING / ENGINEERING / BUILDING  │
+│  OPERATOR       : RUDRA                              │
+│  DESIGNATION    : DEVELOPER / BUILDER                │
+│  CLASSIFICATION : SOFTWARE & CREATIVE TECHNOLOGY     │
+│  LOCATION       : EARTH / INDIA                      │
+│  CURRENT MODE   : EXPLORING / ENGINEERING / BUILDING │
 │                                                      │
 └──────────────────────────────────────────────────────┘
 ```
