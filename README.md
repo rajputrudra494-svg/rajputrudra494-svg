@@ -1,283 +1,386 @@
-&#x20;\<div align="center">
+![MISSION CONTROL](assets/mission-banner.svg)
 
-\<img src="assets/mission-banner.svg" width="100%" alt="MISSION CONTROL // RUDRA"/>
+<div align="center">
 
-\<br/>
+# MISSION CONTROL // RUDRA
 
-\<h2>INDEPENDENT DEVELOPER & EXPERIMENTAL BUILDER\</h2>
+### INDEPENDENT DEVELOPER · CREATIVE ENGINEER · EXPERIMENTAL BUILDER
 
-\<p> \<code>OPERATOR MC-001\</code> \&nbsp; · \&nbsp; \<code>EARTH / INDIA\</code> \&nbsp; · \&nbsp; \<code>BUILDING THE UNEXPECTED\</code> \</p>
+`OPERATOR MC-001` &nbsp; `EARTH / INDIA` &nbsp; `INDEPENDENT DIVISION`
 
-\<p>\<i>Exploring ideas. Engineering experiences. Building beyond conventional boundaries.\</i>\</p>
+**Exploring systems. Engineering experiences. Building beyond conventional boundaries.**
 
-\<br/>
+[PROJECT ARCHIVE](https://github.com/rajputrudra494-svg?tab=repositories) · [GITHUB PROFILE](https://github.com/rajputrudra494-svg) · [ESTABLISH CONTACT](mailto:rajputrudra494@gmail.com)
 
-\<a href="#operator-profile">OPERATOR PROFILE\</a>   /  
-\<a href="#mission-archive">MISSION ARCHIVE\</a>   /  
-\<a href="#technology-array">TECHNOLOGY ARRAY\</a>   /  
-\<a href="#development-log">DEVELOPMENT LOG\</a>   /  
-\<a href="#transmission">TRANSMISSION\</a>
+</div>
 
-\<br/>\<br/>
+![System divider](assets/system-divider.svg)
 
-\<img src="assets/system-divider.svg" width="100%" alt="System divider"/>
+# 00 / COMMAND OVERVIEW
 
-\</div>
+<details>
+<summary><strong>OPERATOR DOSSIER — MC-001</strong></summary>
 
-\<a id="operator-profile">\</a>
+| FIELD | CLASSIFICATION |
+|:--|:--|
+| Operator | Rudra Singh |
+| Designation | Independent Developer |
+| Division | Mission Control |
+| Base | India |
+| Primary Domain | Software & Creative Technology |
+| Operational Focus | Development / Engineering / Experimentation |
+| Current Phase | Learning · Building · Refining |
 
-\<div align="center">
+</details>
 
-\<h2>01 // OPERATOR IDENTIFICATION\</h2>
+### THE OPERATOR
 
-\<code>PERSONNEL FILE : MC-001\</code> · \<code>ACCESS LEVEL : PUBLIC\</code>
+I'm a student developer interested in understanding technology by building with it.
 
-\</div>
+My interests move across software engineering, interactive web experiences, multiplayer game systems, 3D environments and creative technology.
 
-### RUDRA SINGH
+I enjoy exploring unfamiliar tools, experimenting with ideas and connecting different disciplines to create functional experiences.
 
-**Student Developer · Independent Builder · Experimental Thinker**
+I don't want to limit myself to a single development domain. I want to understand how different systems work and what becomes possible when they come together.
 
-I'm interested in turning ideas into functional digital experiences.
+### CORE DIRECTIVE
 
-My exploration spans web development, software engineering, game development and 3D environments. I enjoy experimenting with unfamiliar technologies, understanding how systems work and bringing different disciplines together to create something meaningful.
+> Learn deeply. Experiment freely. Engineer thoughtfully. Build things that matter.
 
-I'm continuously learning, building projects and exploring the possibilities of technology.
+| PRINCIPLE | OBJECTIVE |
+|:--|:--|
+| Curiosity | Explore unfamiliar territory |
+| Understanding | Learn how systems actually work |
+| Experimentation | Test unconventional ideas |
+| Engineering | Turn concepts into functional systems |
+| Refinement | Improve quality through iteration |
+| Execution | Complete and release real projects |
 
-### CURRENT DIRECTIVE
+![System divider](assets/system-divider.svg)
 
-- Building interactive digital experiences.
-- Exploring game engineering and multiplayer systems.
-- Improving programming and software development skills.
-- Experimenting with 3D environments and creative technology.
-- Turning concepts and ideas into working projects.
+# 01 / MISSION OPERATIONS
 
-### OPERATOR DATA
+`PROJECT ARCHIVE // SELECTED ENGINEERING OPERATIONS`
 
-| FIELD          | INFORMATION |
-| :------------- | :---------- |
-| Designation    | MC-001      |
-| Classification | Developer   |
-| Base           | India       |
-| Division       | Independent |
-| Primary Focus  | Engineering |
-| Status         | Active      |
+Projects are the centre of this workspace. Each represents a different area of exploration and development.
 
-\<div align="center">
+## OPERATION 001 — FLIGHT SIMULATOR
 
-\<code>EXPLORE // EXPERIMENT // ENGINEER // REFINE\</code>
+![Flight Simulator](assets/mission-flight.svg)
 
-\<img src="assets/system-divider.svg" width="100%" alt="System divider"/>
+**CLASSIFICATION:** SIMULATION / INTERACTIVE ENGINEERING
 
-\</div>
+An independent flight simulation project exploring interactive simulation and software development.
 
-\<a id="mission-archive">\</a>
+**MISSION INTELLIGENCE**
 
-\<div align="center">
+| ATTRIBUTE | DETAILS |
+|:--|:--|
+| Mission Code | MC-FS-001 |
+| Domain | Simulation |
+| Focus | Interactive systems |
+| Repository | [Flight Simulator](https://github.com/rajputrudra494-svg/Flight-Simulator) |
 
-\<h2>02 // MISSION ARCHIVE\</h2>
-
-\<code>PROJECT DATABASE : MC-ARCHIVE\</code>
-
-\<p>Selected projects, engineering experiments and ongoing explorations.\</p>
-
-\</div>
-
-### MISSION 001 — FLIGHT SIMULATOR
-
-\<img src="assets/mission-flight.svg" width="100%" alt="Flight Simulator mission"/>
-
-**Flight Simulator**
-
-An experimental flight simulation project exploring interactive simulation and software development.
-
-| CLASSIFICATION | DETAILS                                                                      |
-| :------------- | :--------------------------------------------------------------------------- |
-| Mission ID     | MC-001-FS                                                                    |
-| Domain         | Simulation                                                                   |
-| Repository     | [ACCESS SOURCE CODE](https://github.com/rajputrudra494-svg/Flight-Simulator) |
-| Status         | Project repository                                                           |
+**SOURCE ACCESS:** [OPEN REPOSITORY ↗](https://github.com/rajputrudra494-svg/Flight-Simulator)
 
 ---
 
-### MISSION 002 — THE HOLLOW SIGNAL
+## OPERATION 002 — THE HOLLOW SIGNAL
 
-\<img src="assets/mission-hollow\.svg" width="100%" alt="The Hollow Signal mission"/>
+![The Hollow Signal](assets/mission-hollow.svg)
 
-**The Hollow Signal**
+**CLASSIFICATION:** GAME ENGINEERING / MULTIPLAYER SYSTEMS
 
-A multiplayer horror game focused on atmosphere, mystery and unpredictable gameplay.
+An experimental multiplayer horror experience built around atmosphere, mystery, exploration and unpredictable gameplay.
 
-Developed using Godot, with an experimental multiplayer architecture designed around player interaction and networked gameplay.
+The project explores networked gameplay and player-dependent experiences, with a focus on creating an experience that changes according to the number of participants.
 
-| CLASSIFICATION  | DETAILS                  |
-| :-------------- | :----------------------- |
-| Mission ID      | MC-002-THS               |
-| Engine          | Godot 4                  |
-| Networking      | ENet                     |
-| Player Capacity | 1–6                      |
-| Domain          | Multiplayer / Horror     |
-| Status          | Experimental development |
+**TECHNICAL INTELLIGENCE**
+
+| ATTRIBUTE | DETAILS |
+|:--|:--|
+| Mission Code | MC-THS-002 |
+| Engine | Godot 4 |
+| Networking | ENet |
+| Player Capacity | 1–6 |
+| Genre | Multiplayer Horror |
+| Platforms | Web / Desktop |
+| Focus | Networking / Gameplay / Atmosphere |
+
+**ENGINEERING AREAS**
+
+- Multiplayer session architecture.
+- Player synchronization and interaction.
+- Network reliability and reconnection.
+- Variable player-count experiences.
+- Environmental storytelling.
 
 ---
 
-### MISSION 003 — EXPERIMENTAL ARCHIVE
+## OPERATION 003 — EXPERIMENTAL ARCHIVE
 
-**Technical experiments and prototypes**
+**CLASSIFICATION:** RESEARCH / PROTOTYPING / CREATIVE TECHNOLOGY
 
-An ongoing collection of experiments across frontend development, software engineering, creative technology, automation and interactive systems.
+An expanding collection of prototypes, experiments and independent technical explorations.
 
-\<code>STATUS : CONTINUOUS EXPLORATION\</code>
+**RESEARCH TERRITORIES**
 
-\<div align="center">
+- Interactive web experiences.
+- Programming and software experiments.
+- 3D environments and digital worlds.
+- Automation and backend systems.
+- Creative applications of technology.
+- Unconventional product concepts.
 
-\<img src="assets/system-divider.svg" width="100%" alt="System divider"/>
+[EXPLORE THE COMPLETE PROJECT ARCHIVE ↗](https://github.com/rajputrudra494-svg?tab=repositories)
 
-\</div>
+![System divider](assets/system-divider.svg)
 
-\<a id="technology-array">\</a>
+# 02 / ENGINEERING DIVISIONS
 
-\<div align="center">
+`MULTIDISCIPLINARY DEVELOPMENT STRUCTURE`
 
-\<h2>03 // TECHNOLOGY ARRAY\</h2>
+### DIVISION A — WEB ENGINEERING
 
-\<code>TECHNICAL CAPABILITIES : DEVELOPING\</code>
+**Objective:** Build intuitive, interactive and visually refined digital experiences.
 
-\<p>Technologies explored and used across development projects.\</p>
+- Frontend architecture.
+- Responsive interfaces.
+- Interactive user experiences.
+- Modern web technologies.
 
-\</div>
+`HTML` · `CSS` · `JAVASCRIPT`
 
-### PROGRAMMING & WEB DEVELOPMENT
+### DIVISION B — SOFTWARE ENGINEERING
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,python,c](https://skillicons.dev/icons?i=html,css,js,python,c)" alt="Programming and web technologies"/>
-\</p>
+**Objective:** Understand programming fundamentals and develop functional software systems.
+
+- Programming logic.
+- Problem-solving.
+- Software experimentation.
+- Application development.
+
+`PYTHON` · `C`
+
+### DIVISION C — GAME ENGINEERING
+
+**Objective:** Develop interactive worlds and systems that respond to player actions.
+
+- Gameplay systems.
+- Multiplayer architecture.
+- Game mechanics.
+- Interactive environments.
+
+`GODOT` · `ENET`
+
+### DIVISION D — SPATIAL ENGINEERING
+
+**Objective:** Explore digital environments and three-dimensional experiences.
+
+- 3D modelling.
+- Environment creation.
+- Spatial design.
+- Visual experimentation.
+
+`BLENDER` · `3D WORKFLOWS`
+
+### DIVISION E — SYSTEMS & INFRASTRUCTURE
+
+**Objective:** Explore the tools and systems behind modern development.
+
+- Version control.
+- Development environments.
+- Backend experimentation.
+- Project deployment.
+
+`GIT` · `GITHUB` · `SUPABASE` · `VSCODE` · `LINUX`
+
+![System divider](assets/system-divider.svg)
+
+# 03 / TECHNOLOGY MATRIX
+
+`TECHNICAL TOOLKIT // MC-001`
+
+### PROGRAMMING & WEB
+
+![Web and programming technologies](https://skillicons.dev/icons?i=html,css,js,python,c)
+
+### GAME DEVELOPMENT & 3D
+
+![Game and 3D technologies](https://skillicons.dev/icons?i=godot,blender)
 
 ### DEVELOPMENT ENVIRONMENT
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,windows](https://skillicons.dev/icons?i=git,github,vscode,linux,windows)" alt="Development environment"/>
-\</p>
+![Development tools](https://skillicons.dev/icons?i=git,github,vscode,linux,windows)
 
-### CREATIVE & ENGINEERING TOOLS
+### BACKEND & INFRASTRUCTURE
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=godot,blender,supabase](https://skillicons.dev/icons?i=godot,blender,supabase)" alt="Creative and engineering tools"/>
-\</p>
+![Backend tools](https://skillicons.dev/icons?i=supabase)
 
-### DEVELOPMENT PHILOSOPHY
+| CATEGORY | TOOLSET |
+|:--|:--|
+| Languages | Python, C, JavaScript |
+| Frontend | HTML, CSS |
+| Game Development | Godot |
+| 3D | Blender |
+| Backend | Supabase |
+| Version Control | Git, GitHub |
+| IDE | Visual Studio Code |
+| Operating Systems | Windows, Linux |
 
-> Learn the fundamentals. Experiment with ideas. Build practical things. Improve through iteration.
+*The technology matrix represents tools explored and used across projects. It is an evolving toolkit, not a claim of mastery.*
 
-\<div align="center">
+![System divider](assets/system-divider.svg)
 
-\<img src="assets/system-divider.svg" width="100%" alt="System divider"/>
+# 04 / RESEARCH & DEVELOPMENT
 
-\</div>
+`R&D DIVISION // FUTURE EXPLORATION`
 
-\<a id="development-log">\</a>
+Beyond current projects, these are the technical areas I find interesting and want to explore further.
 
-\<div align="center">
+| RESEARCH AREA | DIRECTION |
+|:--|:--|
+| Interactive Systems | More immersive digital experiences |
+| Multiplayer Architecture | Reliable networked applications |
+| Game Technology | Gameplay and environmental systems |
+| 3D Development | Procedural and interactive environments |
+| Automation | Useful software workflows |
+| Creative Technology | Combining engineering and design |
 
-\<h2>04 // DEVELOPMENT LOG\</h2>
+### DEVELOPMENT QUESTIONS
 
-\<code>OPERATOR ACTIVITY : PUBLIC RECORD\</code>
+- How can interfaces feel more intuitive without becoming complicated?
+- How can multiplayer experiences remain reliable under different conditions?
+- How can 3D environments become more interactive?
+- How can different technologies work together to solve practical problems?
 
-\<p>Development activity, repositories and contribution history.\</p>
+`RESEARCH STATUS : CONTINUOUS`
 
-\<br/>
+![System divider](assets/system-divider.svg)
 
-\<a href="[https://github.com/rajputrudra494-svg?tab=repositories](https://github.com/rajputrudra494-svg?tab=repositories)">
-\<img src="[https://img.shields.io/badge/REPOSITORIES-EXPLORE-102624?style=for-the-badge&logo=github&logoColor=75D8D0](https://img.shields.io/badge/REPOSITORIES-EXPLORE-102624?style=for-the-badge\&logo=github\&logoColor=75D8D0)" alt="Explore repositories"/>
-\</a>
+# 05 / MISSION STATUS BOARD
 
-\<a href="[https://github.com/rajputrudra494-svg?tab=stars](https://github.com/rajputrudra494-svg?tab=stars)">
-\<img src="[https://img.shields.io/badge/STARS-EXPLORE-102624?style=for-the-badge&logo=github&logoColor=75D8D0](https://img.shields.io/badge/STARS-EXPLORE-102624?style=for-the-badge\&logo=github\&logoColor=75D8D0)" alt="Explore stars"/>
-\</a>
+`OPERATIONAL OVERVIEW`
 
-\<a href="[https://github.com/rajputrudra494-svg](https://github.com/rajputrudra494-svg)">
-\<img src="[https://img.shields.io/badge/PROFILE-ACTIVE-102624?style=for-the-badge&logo=github&logoColor=75D8D0](https://img.shields.io/badge/PROFILE-ACTIVE-102624?style=for-the-badge\&logo=github\&logoColor=75D8D0)" alt="GitHub profile"/>
-\</a>
+| SYSTEM | CURRENT CLASSIFICATION |
+|:--|:--|
+| Web Development | Active Exploration |
+| Software Engineering | Continuous Learning |
+| Game Development | Project Development |
+| 3D & Environments | Experimental |
+| Backend Systems | Exploration |
+| Creative Technology | Research |
 
-\<br/>\<br/>
+### CURRENT PRIORITIES
 
-\<h3>CONTRIBUTION ACTIVITY\</h3>
+1. Strengthening programming and software fundamentals.
+2. Developing practical projects.
+3. Exploring multiplayer and interactive systems.
+4. Improving engineering and design decisions.
+5. Building a stronger portfolio of completed work.
 
-\<img src="[https://ghchart.rshah.org/75D8D0/rajputrudra494-svg](https://ghchart.rshah.org/75D8D0/rajputrudra494-svg)" width="100%" alt="GitHub contribution calendar"/>
+![System divider](assets/system-divider.svg)
 
-\<br/>\<br/>
+# 06 / DEVELOPMENT TELEMETRY
 
-\<code>ACTIVITY TRACKING : ENABLED\</code>
+`PUBLIC ACTIVITY // GITHUB NETWORK`
 
-\<br/>\<br/>
+### REPOSITORY ACCESS
 
-\<a href="[https://github.com/rajputrudra494-svg?tab=repositories](https://github.com/rajputrudra494-svg?tab=repositories)">
-VIEW PROJECT DATABASE →
-\</a>
+| TERMINAL | DESTINATION |
+|:--|:--|
+| Repository Database | [Browse all repositories ↗](https://github.com/rajputrudra494-svg?tab=repositories) |
+| Contribution History | [Open GitHub profile ↗](https://github.com/rajputrudra494-svg) |
+| Starred Projects | [Explore starred repositories ↗](https://github.com/rajputrudra494-svg?tab=stars) |
+| Project Discussions | [GitHub Discussions ↗](https://github.com/rajputrudra494-svg/discussions) |
 
-\</div>
+### SIGNAL MONITOR
 
-\<img src="assets/signal-animation.svg" width="100%" alt="Mission Control signal telemetry"/>
+![Mission Control signal telemetry](assets/signal-animation.svg)
 
-\<div align="center">
+`TRANSMISSION STATUS : MONITORING`
 
-\<h2>05 // DEVELOPMENT DIRECTIVE\</h2>
+GitHub's native contribution calendar remains available directly on the profile.
 
-\<code>MC-001 : OPERATING PRINCIPLES\</code>
-
-\</div>
+### DEVELOPMENT LOG
 
 ```text
-01  EXPLORE
-    Discover ideas beyond familiar boundaries.
+[LOG 001]  EXPLORE
+           Identify problems worth solving.
 
-02  EXPERIMENT
-    Test concepts. Challenge assumptions.
+[LOG 002]  INVESTIGATE
+           Understand the underlying systems.
 
-03  ENGINEER
-    Turn concepts into functional systems.
+[LOG 003]  EXPERIMENT
+           Test ideas and possible approaches.
 
-04  REFINE
-    Improve the details. Strengthen the foundation.
+[LOG 004]  ENGINEER
+           Build the functional solution.
 
-05  SHIP
-    Make the work real.
+[LOG 005]  REFINE
+           Improve quality and reliability.
+
+[LOG 006]  RELEASE
+           Turn completed work into something real.
 ```
 
-\<div align="center">
+![System divider](assets/system-divider.svg)
 
-\<img src="assets/system-divider.svg" width="100%" alt="System divider"/>
+# 07 / OPERATING PHILOSOPHY
 
-\</div>
+`THE MC-001 ENGINEERING STANDARD`
 
-\<a id="transmission">\</a>
+**01 — UNDERSTAND BEFORE BUILDING**
 
-\<div align="center">
+Know the problem before choosing the technology.
 
-\<h2>06 // TRANSMISSION TERMINAL\</h2>
+**02 — FUNCTION BEFORE DECORATION**
 
-\<code>ESTABLISH CONNECTION\</code>
+A beautiful interface should also work beautifully.
 
-\<br/>\<br/>
+**03 — SIMPLICITY OVER UNNECESSARY COMPLEXITY**
 
-Interested in technology, development or building something interesting?
+The best solution is not always the most complicated one.
 
-\<br/>\<br/>
+**04 — EXPERIMENT WITHOUT FEAR OF ITERATION**
 
-\<a href="[https://github.com/rajputrudra494-svg](https://github.com/rajputrudra494-svg)"> \<img src="[https://img.shields.io/badge/GITHUB-75D8D0?style=for-the-badge&logo=github&logoColor=080F19](https://img.shields.io/badge/GITHUB-75D8D0?style=for-the-badge\&logo=github\&logoColor=080F19)" alt="GitHub"/> \</a>
+Mistakes and prototypes are part of engineering.
 
- 
+**05 — BUILD TO LEARN**
 
-\<a href="mailto\:rajputrudra494\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-318E88?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-318E88?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+Every project should teach something valuable.
 
-\<br/>\<br/>
+**06 — FINISH WHAT YOU START**
 
-\<code>MISSION CONTROL // RUDRA\</code>
+A completed practical project is worth more than an endless list of ideas.
 
-\<p>\<sub>BUILD WITH CURIOSITY. ENGINEER WITH INTENT.\</sub>\</p>
+![System divider](assets/system-divider.svg)
 
-\<img src="assets/system-divider.svg" width="100%" alt="System divider"/>
+# 08 / TRANSMISSION TERMINAL
 
-\<sub>END OF TRANSMISSION · MC-001 · INDIA\</sub>
+`COMMUNICATION CHANNEL : OPEN`
 
-\</div>
+Interested in software, technology, creative engineering or building something interesting?
+
+I'm open to meaningful technical conversations, exchanging ideas and exploring collaboration opportunities.
+
+### ESTABLISH CONNECTION
+
+- **GitHub:** [@rajputrudra494-svg](https://github.com/rajputrudra494-svg)
+- **Email:** [rajputrudra494@gmail.com](mailto:rajputrudra494@gmail.com)
+
+---
+
+![Mission Control](assets/mission-banner.svg)
+
+<div align="center">
+
+### MISSION CONTROL // RUDRA
+
+`OPERATOR MC-001` · `INDEPENDENT BY DESIGN`
+
+**CURIOSITY STARTS IT. ENGINEERING MAKES IT REAL.**
+
+`END OF TRANSMISSION.`
+
+</div>
